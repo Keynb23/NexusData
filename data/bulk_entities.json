@@ -1,0 +1,12 @@
+[
+  {"full_name": "Wayne Enterprises", "type": "Organization", "score": 0.95},
+  {"full_name": "Bruce Wayne", "type": "Person", "score": 0.99},
+  {"full_name": "Stark Industries", "type": "Organization", "score": 0.92},
+  {"full_name": "Tony Stark", "type": "Person", "score": 0.88},
+  {"full_name": "LexCorp", "type": "Organization", "score": 0.76},
+  {"full_name": "Clark Kent", "type": "Person", "score": 0.99},
+  {"full_name": "Oscorp", "type": "Organization", "score": 0.82},
+  {"full_name": "Peter Parker", "type": "Person", "score": 0.84},
+  {"full_name": "Massive Dynamic", "type": "Organization", "score": 0.88},
+  {"full_name": "Olivia Dunham", "type": "Person", "score": 0.93}
+]
